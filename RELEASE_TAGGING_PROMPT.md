@@ -1,6 +1,6 @@
 # Release Tagging Prompt
 
-Use this prompt with Copilot Chat to create both release tags for TinyToolSubmitter.
+TinyToolSubmitter is retired. This release tagging prompt is retained for historical reference only.
 
 ```text
 In /Users/jamesmontemagno/Projects/TinyToolSubmitter, do a safe dual-release tagging flow for version <VERSION>:

@@ -1,14 +1,28 @@
 # tiny-tool-submitter
 
+> **Retired:** TinyToolSubmitter is retired for both Node/npm and .NET/NuGet. Do not use the CLI for new submissions. Instead, use the [Tiny Tool Town submission form](https://github.com/shanselman/TinyToolTown/issues/new?template=submit-tool.yml) or the [agent prompt on the submission page](https://www.tinytooltown.com/submit/).
+
 CLI tool to help submit your project to Tiny Tool Town using the Microsoft Copilot SDK.
 
-## Install
+## Optional removal
+
+If you installed the npm package globally, you can remove it:
+
+```bash
+npm uninstall -g tiny-tool-submitter
+```
+
+A one-shot `npx tiny-tool-submitter` invocation does not install a global package, so there is no global installation to remove.
+
+## Legacy Install
+
+The following commands are retained for historical reference, not for new submissions.
 
 ```bash
 npm install -g tiny-tool-submitter
 ```
 
-## Usage
+## Legacy Usage
 
 ```bash
 tiny-tool-submit [path-to-repo]
@@ -26,7 +40,7 @@ Options:
 In interactive mode, the CLI includes Tiny Tool Town's optional page `theme`
 picker and prints a color swatch preview for each available theme.
 
-## Requirements
+## Legacy Requirements
 
 - Node.js `^20.19.0` or `>=22.12.0`
 - GitHub Copilot access configured for the SDK call
@@ -38,7 +52,9 @@ Runtime selection order:
 2. `COPILOT_CLI_PATH`
 3. Microsoft Copilot SDK's bundled runtime (in-process by default)
 
-## Release
+## Legacy Release
+
+The following describes the existing workflow for historical reference.
 
 This package is published by GitHub Actions from this repository:
 

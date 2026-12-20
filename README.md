@@ -1,5 +1,7 @@
 # TinyToolSubmitter
 
+> **Retired:** TinyToolSubmitter is retired for both .NET/NuGet and Node/npm. Do not use the CLI for new submissions. Instead, use the [Tiny Tool Town submission form](https://github.com/shanselman/TinyToolTown/issues/new?template=submit-tool.yml) or the [agent prompt on the submission page](https://www.tinytooltown.com/submit/).
+
 Standalone repo for the Tiny Tool Town submitter CLI.
 
 ![TinyClips 2026-02-14 at 22 55 08](https://github.com/user-attachments/assets/a5f2e541-9b27-48d3-a369-a3d96ae5e5e0)
@@ -8,7 +10,20 @@ Standalone repo for the Tiny Tool Town submitter CLI.
 [![NuGet prerelease](https://img.shields.io/nuget/vpre/TinyToolSubmitter?style=flat-square&logo=nuget&label=prerelease)](https://www.nuget.org/packages/TinyToolSubmitter)
 [![NuGet downloads](https://img.shields.io/nuget/dt/TinyToolSubmitter?style=flat-square&logo=nuget&label=downloads)](https://www.nuget.org/packages/TinyToolSubmitter)
 
-## Quick Start
+## Optional removal
+
+If you installed either tool globally, you can remove it:
+
+```bash
+dotnet tool uninstall --global TinyToolSubmitter
+npm uninstall -g tiny-tool-submitter
+```
+
+Run only the command for each package you installed. One-shot `dnx` and `npx` invocations do not install a global tool, so there is no global installation to remove for those.
+
+## Legacy Quick Start
+
+The following commands are retained for historical reference, not for new submissions.
 
 Prerequisites:
 
@@ -43,7 +58,7 @@ tiny-tool-submit [path-to-repo]
 - `.github/workflows/publish-npm.yml` — npm release workflow
 - `LICENSE` — MIT license
 
-## Local Development
+## Legacy Local Development
 
 ### .NET
 
@@ -81,14 +96,16 @@ cd nodejs
 npm run dev -- [path-to-repo]
 ```
 
-### npm install alternative
+### Legacy npm install alternative
 
 ```bash
 npm install -g tiny-tool-submitter
 tiny-tool-submit [path-to-repo]
 ```
 
-## Release Workflow
+## Legacy Release Workflow
+
+The following describes the existing workflows for historical reference.
 
 This repo includes tag-triggered workflows for both NuGet and npm:
 
@@ -111,7 +128,7 @@ Trusted-publishing policies must be configured once for the package owners:
 - NuGet.org: repository owner `jamesmontemagno`, repository `TinyToolSubmitter`, workflow file `release-submitter.yml`, package owner `JamesMontemagno`, and no GitHub environment.
 - npm: GitHub Actions publisher for owner `jamesmontemagno`, repository `TinyToolSubmitter`, workflow file `publish-npm.yml`, and no environment.
 
-## Tool Usage
+## Legacy Tool Usage
 
 Options:
 
